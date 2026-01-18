@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+
+# Guild data (user configs)
+src/guild-data/*.json

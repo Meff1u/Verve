@@ -1,0 +1,76 @@
+{
+    "language": {
+        "text": "Polski (pl-PL)",
+        "emoji": "🇵🇱"
+    },
+    "errors": {
+        "command_execution": "❌ Wystąpił błąd podczas wykonywania komendy!",
+        "unknown_command": "❌ Nieznana komenda!"
+    },
+    "help": {
+        "command_description": "Wyświetla pomoc i informacje o bocie",
+        "select_placeholder": "📖 Wybierz stronę",
+        "pages": {
+            "main": {
+                "label": "🏠 Strona Główna",
+                "description": "Podstawowe informacje o bocie",
+                "title": "# 🎵 Witaj w Verve!",
+                "content": [
+                    "Hej! Jestem **Verve** - Twój osobisty bot muzyczny!",
+                    "",
+                    "### 🎧 Co potrafię?",
+                    "Mogę odtwarzać muzykę z różnych źródeł:",
+                    "- **YouTube** - filmy i playlisty",
+                    "- **Spotify** - utwory, albumy i playlisty",
+                    "- **SoundCloud** - utwory i playlisty",
+                    "- **Pliki** - bezpośrednie linki do plików audio",
+                    "",
+                    "### 🚀 Jak zacząć?",
+                    "Użyj komendy `/start`, abym dołączył do Twojego kanału głosowego. Gdy już tam będę, jestem gotowy grać Twoje ulubione kawałki!",
+                    "",
+                    "-# *Wybierz stronę z menu poniżej, aby dowiedzieć się więcej.*"
+                ]
+            },
+            "tutorials": {
+                "label": "📚 Poradniki",
+                "description": "Dodatkowe informacje i przewodniki",
+                "title": "# 📚 Poradniki i Przewodniki",
+                "content": [
+                    "### 🔧 Wkrótce!",
+                    "Ta sekcja jest w trakcie budowy.",
+                    "",
+                    "Tutaj znajdziesz:",
+                    "- Szczegółowe opisy komend",
+                    "- Porady i triki",
+                    "- FAQ",
+                    "",
+                    "*Sprawdź później, czy są aktualizacje!*"
+                ]
+            },
+            "language": {
+                "label": "🌍 Język",
+                "description": "Zmień język bota",
+                "title": "# 🌍 Ustawienia Języka",
+                "content_before": [
+                    "Możesz zmienić język bota dla tego serwera.",
+                    "",
+                    "### 📋 Dostępne języki:"
+                ],
+                "content_after": [
+                    "",
+                    "### ⚙️ Jak zmienić?",
+                    "Kliknij przycisk poniżej, aby otworzyć wybór języka.",
+                    ""
+                ],
+                "permission_notice": "-# Tylko administratorzy mogą zmieniać język bota.",
+                "button_label": "🌐 Zmień Język",
+                "modal_title": "Zmień Język",
+                "modal_select_label": "Wybierz język z list:",
+                "modal_select_placeholder": "Wybierz swój język...",
+                "success": "✅ Język zmieniony na **Polski**!",
+                "error_invalid": "❌ Nieprawidłowy kod języka!",
+                "error_permission": "❌ Tylko administratorzy mogą zmieniać język!"
+            }
+        }
+    }
+}
